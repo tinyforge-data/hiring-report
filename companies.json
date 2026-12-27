@@ -1,0 +1,5 @@
+{
+  "ashby": ["cohere", "elevenlabs", "harvey", "linear", "notion", "openai", "perplexity", "ramp", "replit", "sierra", "snowflake", "supabase"],
+  "greenhouse": ["affirm", "airbnb", "anthropic", "asana", "brex", "cloudflare", "coinbase", "databricks", "datadog", "discord", "dropbox", "duolingo", "elastic", "figma", "gitlab", "instacart", "lyft", "mongodb", "okta", "pinterest", "reddit", "robinhood", "roblox", "scaleai", "stripe", "twilio", "vercel"],
+  "lever": ["palantir"]
+}

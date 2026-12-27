@@ -1,0 +1,23 @@
+name: Weekly report
+on:
+  schedule:
+    - cron: '17 1 * * 1' # Mondays 01:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: report
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node report.js
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A README.md data reports
+          git diff --cached --quiet || (git commit -m "Update hiring report" && git push)
